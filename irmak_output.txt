@@ -1,0 +1,2 @@
+fastest Way: A -> C
+Total Time: 30 min
